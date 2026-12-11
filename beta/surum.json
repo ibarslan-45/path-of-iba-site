@@ -1,12 +1,26 @@
 {
-  "version": "0.1.0-beta.1",
-  "date": "2026-12-10",
+  "version": "0.1.0-beta.2",
+  "date": "2026-12-11",
   "notes": {
     "tr": [
-      "İlk kapalı beta: leveling rehberi, build rehberi, veritabanı, fiyat kontrolü, item filter, craft, stash ve AI chat."
+      "Hakkında ekranında ve tepsi menüsünde \"Geri bildirim gönder\"; AI cevaplarında \"Bildir\".",
+      "\"Kayıtları hazırla\": maskelenmiş kayıtları tek bir zip dosyası olarak Masaüstüne yazar.",
+      "Yeni beta çıkınca program haber verir (Ayarlar > Genel'den kapatılır). Store sürümünde \"Güncellemeleri denetle\" Store sayfasını açar.",
+      "Sürüm değişince ilk açılışta bu \"Yenilikler\" ekranı açılır.",
+      "Rozet artık \"Beta\". Hakkında'da oyun verisinin kaynakları, Veritabanı'nda kullanılan commit'ler yazar.",
+      "Bu betada OpenAI'nin web araması gizli; web araması için Anthropic'i seç.",
+      "Path of Exile 2 1.0 verisi bir sonraki güncellemeyle gelecek.",
+      "Store dışından kurduysan yeni sürümü sana gönderilen bağlantıdan indir; Store sürümünü Microsoft Store günceller."
     ],
     "en": [
-      "First closed beta: leveling guide, build guide, database, price check, item filter, craft, stash and AI chat."
+      "\"Send feedback\" in About and in the tray menu; \"Report\" on AI answers.",
+      "\"Prepare logs\": writes the masked logs to the Desktop as one zip file.",
+      "The program tells you when a new beta is out (turn it off in Settings > General). In the Store version \"Check for updates\" opens the Store page.",
+      "After a version change this \"What's new\" screen opens at the first start.",
+      "The badge now says \"Beta\". About lists where the game data comes from; the Database shows the commits used.",
+      "OpenAI's web search is hidden in this beta; pick Anthropic for web search.",
+      "The Path of Exile 2 1.0 data comes with the next update.",
+      "If you installed outside the Store, download the new version from the link you were sent; Microsoft Store updates the Store version."
     ]
   }
 }
