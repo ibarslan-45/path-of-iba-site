@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Path of İBA privacy policy</title>
+<link rel="icon" href="../logo.png">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header><a class="home" href="../"><img src="../logo.png" alt="" width="32" height="32"> Path of İBA</a><nav><a href="../gizlilik/" hreflang="tr">Türkçe</a></nav></header>
+<main>
+<h1>Path of İBA privacy policy</h1>
+<p>Last updated: 2026-12-11</p>
+<p>Path of İBA is a free, unofficial companion program for Path of Exile 2. It isn't affiliated with or endorsed by Grinding Gear Games.</p>
+<h2>In short</h2>
+<ul>
+<li>No accounts, no ads, no telemetry. The program sends no data to us; we have no server.</li>
+<li>Your data stays on your computer. The program sends requests only to the services listed below, and only when you act. The one exception is the daily version check of the beta installed outside Microsoft Store (below).</li>
+<li>AI chat is optional and works with your own API key and the provider you choose.</li>
+</ul>
+<h2>What the program reads</h2>
+<ul>
+<li><strong>Clipboard:</strong> when you press the price check shortcut, the item text the game copied is read once. The program doesn't write to the clipboard.</li>
+<li><strong>The game's log file (Client.txt):</strong> only if you turn it on, read-only. Only zone-entry and level lines are used. The program doesn't send these lines off your computer.</li>
+<li><strong>Files you choose:</strong> build files, filter files, stash screenshots and images you attach to the AI chat. The program doesn't take screenshots and doesn't watch folders.</li>
+<li><strong>Site pages you open:</strong> a Maxroll or Mobalytics page you open in the program's site window. The program reads the build data that's already on that page.</li>
+</ul>
+<h2>What is stored on your computer</h2>
+<ul>
+<li>Settings, builds, progress, filter settings, craft sessions, the stash list and cached images stay in the program's own folder.</li>
+<li>AI chats are stored encrypted with Windows' encryption service (DPAPI).</li>
+<li>API keys are kept in Windows Credential Manager and are never written to a file.</li>
+<li>The beta keeps its own log file (<code>logs\beta.log</code>): error records and the status codes of price requests. Character names, your Windows user name and folder paths are hidden as they are written. The file doesn't leave your computer; only you can share it, with &quot;Prepare logs&quot;.</li>
+<li>Item filters and <code>.build</code> files you create are written to the folder you choose (usually <code>Documents\My Games\Path of Exile 2</code>).</li>
+</ul>
+<h2>What is sent when you act</h2>
+<p>The program never sends any of these requests on a timer or in the background. You send the request; that service's own privacy policy applies.</p>
+<div class="table"><table>
+<thead><tr><th scope="col">When</th><th scope="col">Where</th><th scope="col">What is sent</th></tr></thead>
+<tbody>
+<tr><td>Price check, price estimate, Currency &quot;Refresh&quot;</td><td>Grinding Gear Games: <code>pathofexile.com</code> (trade and Currency Exchange)</td><td>The item's search criteria (type, mods, league). No cookies, session or account data.</td></tr>
+<tr><td>Images (if the setting is on, while the entry is on screen, or with the &quot;Download stash images&quot; button)</td><td>Grinding Gear Games: <code>web.poecdn.com</code>; for passive tree images, GitHub (<code>raw.githubusercontent.com</code>, GGG's official tree repository)</td><td>Only the image's address</td></tr>
+<tr><td>AI chat (optional)</td><td>The provider you choose: Anthropic, OpenAI, Google, or Ollama on your own computer</td><td>Your question, earlier messages in the chat, images you attach and what the program found in its local data. Character names, Client.txt lines, file paths, build notes and build links are not sent. The provider charges your own account.</td></tr>
+<tr><td>AI web search (off by default; you must turn it on)</td><td>The AI provider's search tool, allowed sites only</td><td>A masked search query</td></tr>
+<tr><td>Site window</td><td>The Maxroll or Mobalytics page you open</td><td>Whatever a browser sends to that site; the site's own cookies and policy apply</td></tr>
+<tr><td>Links and the feedback form</td><td>Your system browser</td><td>The program only opens your browser. The program version, the channel (beta or Store), the Windows version and where the button is (About, the tray menu or an AI answer) are added to the feedback form's address; you fill in and submit the form. While there is no form address, the button only copies the contact address to the clipboard.</td></tr>
+</tbody>
+</table></div>
+<h2>Beta version check</h2>
+<p>The beta installed outside Microsoft Store reads a small version file on this site (<code>beta/surum.json</code>) at start, at most once a day, and tells you if a newer beta is out. Nothing is sent with the request: no cookies, no account, no personal information; the User-Agent is only the program's name and version. GitHub Pages, which hosts this site, sees the IP address and the User-Agent, as with any web request. Turn the check off in Settings &gt; General. The Store version never sends this request; Microsoft Store updates it. The program never downloads or installs itself.</p>
+<h2>Feedback</h2>
+<p>The &quot;Feedback&quot; button opens the form on Tally in your browser. What you write and the files you attach reach us through Tally; its privacy policy applies: <a href="https://tally.so/help/gdpr">https://tally.so/help/gdpr</a>. Tally stores form submissions in the European Union.</p>
+<p>&quot;Prepare logs&quot; creates a file from the program's logs and writes it to your Desktop only when you press the button. It holds the program version, the channel, the Windows version, the screen resolution and scale, the language, the data pack and the overlay settings. Character names, guild name, your Windows user name, folder paths, keys, email addresses and trade messages are hidden in it; chats, builds and Client.txt lines never go into it. Attaching it to the form is your choice. We use feedback only to fix the program and don't share it with anyone.</p>
+<h2>Children</h2>
+<p>The program isn't directed at children and doesn't knowingly collect personal information from anyone.</p>
+<h2>Deleting your data</h2>
+<ul>
+<li>Uninstalling the program from Windows Settings &gt; Apps removes the program's folder.</li>
+<li>You can delete API keys in the program's Settings page or in Windows Credential Manager; uninstalling may not remove them.</li>
+<li>Filter and <code>.build</code> files written to your Documents folder are yours; uninstalling doesn't touch them.</li>
+<li>To have a feedback form submission or other feedback you sent deleted, write to <a href="mailto:pathofiba@outlook.com">pathofiba@outlook.com</a> or send a direct message on Discord (<code>panars</code>).</li>
+</ul>
+<h2>Changes</h2>
+<p>If this policy changes, the new version is published on this page with its date.</p>
+<h2>Contact</h2>
+<p>Direct message on Discord (<code>panars</code>) or e-mail: <a href="mailto:pathofiba@outlook.com">pathofiba@outlook.com</a></p>
+</main>
+<footer><p>Path of İBA isn't affiliated with or endorsed by Grinding Gear Games in any way.</p></footer>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Path of İBA gizlilik politikası</title>
+<link rel="icon" href="../logo.png">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header><a class="home" href="../"><img src="../logo.png" alt="" width="32" height="32"> Path of İBA</a><nav><a href="../privacy/" hreflang="en">English</a></nav></header>
+<main>
+<h1>Path of İBA gizlilik politikası</h1>
+<p>Son güncelleme: 2026-12-11</p>
+<p>Path of İBA, Path of Exile 2 için ücretsiz ve gayriresmî bir yardımcı programdır. Grinding Gear Games ile bağlantılı değildir ve Grinding Gear Games tarafından onaylanmamıştır.</p>
+<h2>Kısaca</h2>
+<ul>
+<li>Hesap yok, reklam yok, telemetri yok. Program bize hiçbir veri göndermez; bizim bir sunucumuz yoktur.</li>
+<li>Verilerin bilgisayarında kalır. Program yalnızca senin bir eylemin üzerine, aşağıda sayılan hizmetlere istek gönderir. Tek istisna, Microsoft Store dışından kurulan betanın günlük sürüm denetimidir (aşağıda).</li>
+<li>AI sohbeti isteğe bağlıdır ve senin kendi API anahtarınla, senin seçtiğin sağlayıcıyla çalışır.</li>
+</ul>
+<h2>Programın okudukları</h2>
+<ul>
+<li><strong>Pano:</strong> fiyat kısayoluna bastığında, oyunun kopyaladığı eşya metni bir kez okunur. Program panoya yazmaz.</li>
+<li><strong>Oyunun kayıt dosyası (Client.txt):</strong> yalnızca sen açarsan, salt okunur. Yalnızca bölge girişi ve seviye satırları kullanılır. Program bu satırları bilgisayarından dışarı göndermez.</li>
+<li><strong>Seçtiğin dosyalar:</strong> build dosyaları, filtre dosyaları, stash ekran görüntüleri ve AI sohbetine eklediğin görseller. Program ekran görüntüsü almaz, klasör izlemez.</li>
+<li><strong>Seçtiğin site sayfaları:</strong> program içindeki site penceresinde açtığın Maxroll ya da Mobalytics sayfası. Program o sayfada zaten duran build verisini okur.</li>
+</ul>
+<h2>Bilgisayarında saklananlar</h2>
+<ul>
+<li>Ayarlar, build'ler, ilerleme, filtre ayarları, craft oturumları, stash listesi ve önbellekteki görseller programın kendi klasöründe durur.</li>
+<li>AI sohbetleri, Windows'un şifreleme hizmetiyle (DPAPI) şifrelenerek saklanır.</li>
+<li>API anahtarları Windows Kimlik Bilgileri Yöneticisi'nde durur; hiçbir dosyaya yazılmaz.</li>
+<li>Beta sürümü kendi kayıt dosyasını tutar (<code>logs\beta.log</code>): hata kayıtları ve fiyat isteklerinin durum kodları. Karakter adları, Windows kullanıcı adı ve klasör yolları yazılırken gizlenir. Dosya bilgisayarından çıkmaz; yalnızca &quot;Kayıtları hazırla&quot; ile sen paylaşabilirsin.</li>
+<li>Ürettiğin item filter ve <code>.build</code> dosyaları, seçtiğin klasöre (genellikle <code>Belgeler\My Games\Path of Exile 2</code>) yazılır.</li>
+</ul>
+<h2>Senin eyleminle gönderilenler</h2>
+<p>Program bu isteklerin hiçbirini zamanlayıcıyla ya da arka planda göndermez. İsteği gönderen sensin; o hizmetin kendi gizlilik politikası geçerlidir.</p>
+<div class="table"><table>
+<thead><tr><th scope="col">Ne zaman</th><th scope="col">Nereye</th><th scope="col">Ne gider</th></tr></thead>
+<tbody>
+<tr><td>Fiyat kontrolü, fiyat tahmini, Currency &quot;Yenile&quot;</td><td>Grinding Gear Games: <code>pathofexile.com</code> (trade ve Currency Exchange)</td><td>Eşyanın arama ölçütleri (tür, modlar, lig). Çerez, oturum ve hesap bilgisi gönderilmez.</td></tr>
+<tr><td>Görseller (ayar açıksa, ilgili kayıt ekrandayken ya da &quot;Stash görsellerini indir&quot; düğmesiyle)</td><td>Grinding Gear Games: <code>web.poecdn.com</code>; pasif ağacı görselleri için GitHub (<code>raw.githubusercontent.com</code>, GGG'nin resmî ağaç deposu)</td><td>Yalnızca görselin adresi</td></tr>
+<tr><td>AI sohbeti (isteğe bağlı)</td><td>Seçtiğin sağlayıcı: Anthropic, OpenAI, Google ya da kendi bilgisayarındaki Ollama</td><td>Sorun, sohbetin önceki mesajları, eklediğin görseller ve programın yerel veriden bulduğu bilgiler. Karakter adı, Client.txt satırı, dosya yolu, build notu ve build linki gönderilmez. Ücreti sağlayıcı senin hesabından alır.</td></tr>
+<tr><td>AI web araması (varsayılan kapalı; açman gerekir)</td><td>AI sağlayıcının arama aracı; yalnızca izin listesindeki siteler</td><td>Maskelenmiş arama sorgusu</td></tr>
+<tr><td>Site penceresi</td><td>Açtığın Maxroll ya da Mobalytics sayfası</td><td>Bir tarayıcının o siteye gönderdiği her şey; sitenin kendi çerezleri ve politikası geçerlidir</td></tr>
+<tr><td>Bağlantılar ve geri bildirim formu</td><td>Sistem tarayıcın</td><td>Program yalnızca tarayıcını açar. Geri bildirim formunun adresine program sürümü, kanal (beta ya da Store), Windows sürümü ve düğmenin yeri (Hakkında, tepsi menüsü ya da AI cevabı) eklenir; formu sen doldurup gönderirsin. Form adresi yokken düğme yalnızca iletişim adresini panoya kopyalar.</td></tr>
+</tbody>
+</table></div>
+<h2>Beta sürüm denetimi</h2>
+<p>Microsoft Store dışından kurulan beta, açılışta günde en çok bir kez bu sitedeki küçük bir sürüm dosyasını (<code>beta/surum.json</code>) okur ve daha yeni bir beta varsa haber verir. İstekle hiçbir bilgi gönderilmez: çerez, hesap ya da kişisel bilgi yoktur; User-Agent yalnızca program adı ve sürümüdür. Siteyi barındıran GitHub Pages, her web isteğinde olduğu gibi IP adresini ve User-Agent'ı görür. Denetim Ayarlar &gt; Genel'den kapatılır. Store sürümü bu isteği hiç göndermez; onu Microsoft Store günceller. Program kendini indirmez ve kurmaz.</p>
+<h2>Geri bildirim</h2>
+<p>&quot;Geri bildirim&quot; düğmesi Tally üzerindeki formu tarayıcında açar. Formda yazdıkların ve eklediğin dosyalar Tally aracılığıyla bize ulaşır; Tally'nin gizlilik politikası geçerlidir: <a href="https://tally.so/help/gdpr">https://tally.so/help/gdpr</a>. Form kayıtlarını Tally Avrupa Birliği'nde saklar.</p>
+<p>&quot;Kayıtları hazırla&quot; programın kayıtlarından bir dosya oluşturur ve yalnızca senin bastığın düğmeyle Masaüstüne yazar. Dosyada program sürümü, kanal, Windows sürümü, ekran çözünürlüğü ve ölçeği, dil, veri paketi ve overlay ayarları bulunur. Karakter adları, lonca adı, Windows kullanıcı adı, klasör yolları, anahtarlar, e-posta adresleri ve trade mesajları gizlenir; sohbetler, build'ler ve Client.txt satırları dosyaya hiç girmez. Dosyayı forma eklemek senin kararındır. Geri bildirimleri yalnızca programı düzeltmek için kullanırız ve kimseyle paylaşmayız.</p>
+<h2>Çocuklar</h2>
+<p>Program çocuklara yönelik değildir ve kimseden bilerek kişisel bilgi toplamaz.</p>
+<h2>Verilerini silmek</h2>
+<ul>
+<li>Programı Windows'un &quot;Uygulamalar&quot; ayarlarından kaldırdığında programın klasörü silinir.</li>
+<li>API anahtarlarını programın Ayarlar sayfasından ya da Windows'un Kimlik Bilgileri Yöneticisi'nden silebilirsin; kaldırma bunları silmeyebilir.</li>
+<li>Belgeler klasörüne yazılan filtre ve <code>.build</code> dosyaları senindir; kaldırma onlara dokunmaz.</li>
+<li>Geri bildirim formuyla gönderdiğin bir kaydın ya da bize gönderdiğin başka bir geri bildirimin silinmesini <a href="mailto:pathofiba@outlook.com">pathofiba@outlook.com</a> adresine yazarak ya da Discord'dan özel mesajla (<code>panars</code>) isteyebilirsin.</li>
+</ul>
+<h2>Değişiklikler</h2>
+<p>Bu politika değişirse yeni sürüm bu sayfada, tarihiyle yayımlanır.</p>
+<h2>İletişim</h2>
+<p>Discord'dan özel mesaj (<code>panars</code>) ya da e-posta: <a href="mailto:pathofiba@outlook.com">pathofiba@outlook.com</a></p>
+</main>
+<footer><p>Path of İBA, Grinding Gear Games ile hiçbir şekilde bağlantılı değildir ve Grinding Gear Games tarafından onaylanmamıştır.</p></footer>
+</body>
+</html>

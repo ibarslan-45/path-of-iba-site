@@ -1,0 +1,12 @@
+{
+  "version": "0.1.0-beta.1",
+  "date": "2026-12-10",
+  "notes": {
+    "tr": [
+      "İlk kapalı beta: leveling rehberi, build rehberi, veritabanı, fiyat kontrolü, item filter, craft, stash ve AI chat."
+    ],
+    "en": [
+      "First closed beta: leveling guide, build guide, database, price check, item filter, craft, stash and AI chat."
+    ]
+  }
+}
