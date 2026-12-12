@@ -1,26 +1,20 @@
 {
-  "version": "0.1.0-beta.2",
-  "date": "2026-12-11",
+  "version": "0.1.0-beta.3",
+  "date": "2026-12-12",
   "notes": {
     "tr": [
-      "Hakkında ekranında ve tepsi menüsünde \"Geri bildirim gönder\"; AI cevaplarında \"Bildir\".",
-      "\"Kayıtları hazırla\": maskelenmiş kayıtları tek bir zip dosyası olarak Masaüstüne yazar.",
-      "Yeni beta çıkınca program haber verir (Ayarlar > Genel'den kapatılır). Store sürümünde \"Güncellemeleri denetle\" Store sayfasını açar.",
-      "Sürüm değişince ilk açılışta bu \"Yenilikler\" ekranı açılır.",
-      "Rozet artık \"Beta\". Hakkında'da oyun verisinin kaynakları, Veritabanı'nda kullanılan commit'ler yazar.",
-      "Bu betada OpenAI'nin web araması gizli; web araması için Anthropic'i seç.",
-      "Path of Exile 2 1.0 verisi bir sonraki güncellemeyle gelecek.",
-      "Store dışından kurduysan yeni sürümü sana gönderilen bağlantıdan indir; Store sürümünü Microsoft Store günceller."
+      "Path of İBA artık açık beta: yalnızca Microsoft Store'dan dağıtılıyor ve Store'dan güncelleniyor. Kurulum dosyasıyla kurduysan Microsoft Store'da \"Path of İBA\"yı ara ya da tarayıcıda apps.microsoft.com/detail/9NLRVTCNFNCL adresini aç.",
+      "Leveling rehberine Path of Exile 2 1.0'ın Act 5 ve Act 6'sı eklendi. Bu adımlar henüz oyunda denenmedi; yanlış bir adım görürsen bildir.",
+      "Fiyat kontrolü, 1.0 trade sitesinin mod kodlarıyla arama yapar.",
+      "1.0 build'leri Build Rehberi'nde açılmıyordu; düzeltildi. Build açılır; veri paketinde olmayan gem, pasif ve eşyalar bir uyarıda ayrıca listelenir.",
+      "Oyun verisi hâlâ Path of Exile 2 0.5: veritabanındaki, craft'taki, item filter'daki ve build rehberindeki adlar ve değerler 1.0'dakinden farklı olabilir. 1.0 verisi, kaynaklar 1.0'a geçince bir güncellemeyle gelecek."
     ],
     "en": [
-      "\"Send feedback\" in About and in the tray menu; \"Report\" on AI answers.",
-      "\"Prepare logs\": writes the masked logs to the Desktop as one zip file.",
-      "The program tells you when a new beta is out (turn it off in Settings > General). In the Store version \"Check for updates\" opens the Store page.",
-      "After a version change this \"What's new\" screen opens at the first start.",
-      "The badge now says \"Beta\". About lists where the game data comes from; the Database shows the commits used.",
-      "OpenAI's web search is hidden in this beta; pick Anthropic for web search.",
-      "The Path of Exile 2 1.0 data comes with the next update.",
-      "If you installed outside the Store, download the new version from the link you were sent; Microsoft Store updates the Store version."
+      "Path of İBA is now an open beta: it is distributed and updated only through Microsoft Store. If you installed it with an installer, search Microsoft Store for \"Path of İBA\" or open apps.microsoft.com/detail/9NLRVTCNFNCL in your browser.",
+      "The leveling guide now has Act 5 and Act 6 of Path of Exile 2 1.0. These steps have not been tried in the game yet; if a step is wrong, report it.",
+      "The price check searches with the mod ids of the 1.0 trade site.",
+      "1.0 builds did not open in the Build Guide; fixed. The build opens, and the gems, passives and items the data pack does not have are listed in a warning.",
+      "The game data is still Path of Exile 2 0.5: names and values in the database, craft, item filter and build guide can differ from 1.0. The 1.0 data comes in an update once the sources move to 1.0."
     ]
   }
 }
