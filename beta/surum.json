@@ -10,7 +10,8 @@
       "Interlude'lar 1.0'da oyundan kaldırıldı; Leveling rehberinden de çıktı.",
       "Build Rehberi: 1.0'ın üçüncü silah seti ve silah seti pasifleri düzeltildi. Oyunun BuildPlanner klasöründeki 1.0 build'lerinde pasif ağaç artık işleniyor ve aşamalar adlarındaki seviyeye göre (\"Lvl 23-46\") sıralanıyor.",
       "Fiyat kontrolü şimdilik oyunun dili English olmasını istiyor; Türkçe oyun dili desteği yolda.",
-      "Oyun verisi hâlâ Path of Exile 2 0.5: veritabanındaki, craft'taki, item filter'daki ve build rehberindeki adlar ve değerler 1.0'dakinden farklı olabilir. 1.0 verisi, kaynaklar 1.0'a geçince bir güncellemeyle gelecek."
+      "Oyun verisi artık Path of Exile 2 1.0 (repoe-fork 1.0.0.2.4): yeni gem'ler, Duelist (Master at Arms, Knight) ve Shadow (Assassin, Infiltrator) ascendancy'leri, 1.0 pasif ağacı, waystone ve tablet mod'ları, ligin currency'leri ve kalkanların üç sınıfı (Tower Shields, Crest Shields, Targes). Item filter'ın tabanı NeverSink 1.0.0.",
+      "Craft olasılıkları 1.0 için henüz bilinmiyor: Craft of Exile 1.0 ağırlıklarını yayımlayınca gelecek; o zamana kadar craft, olasılıkların çoğu için \"bilinmiyor\" der."
     ],
     "en": [
       "Path of İBA is now an open beta: it is distributed and updated only through Microsoft Store. If you installed it with an installer, search Microsoft Store for \"Path of İBA\" or open apps.microsoft.com/detail/9NLRVTCNFNCL in your browser.",
@@ -20,7 +21,8 @@
       "The Interludes were removed from the game in 1.0; they are out of the leveling guide too.",
       "Build Guide: 1.0's third weapon set and weapon set passives are fixed. 1.0 builds from the game's BuildPlanner folder now show their passive tree, and stages are ordered by the level in their names (\"Lvl 23-46\").",
       "For now the price check needs the game's language set to English; support for the Turkish game language is on its way.",
-      "The game data is still Path of Exile 2 0.5: names and values in the database, craft, item filter and build guide can differ from 1.0. The 1.0 data comes in an update once the sources move to 1.0."
+      "The game data is now Path of Exile 2 1.0 (repoe-fork 1.0.0.2.4): new gems, the Duelist (Master at Arms, Knight) and Shadow (Assassin, Infiltrator) ascendancies, the 1.0 passive tree, waystone and tablet mods, the league's currencies and the three shield classes (Tower Shields, Crest Shields, Targes). The item filter is based on NeverSink 1.0.0.",
+      "Craft probabilities for 1.0 are not known yet: they come once Craft of Exile publishes 1.0 weights; until then craft shows most of them as \"unknown\"."
     ]
   }
 }
