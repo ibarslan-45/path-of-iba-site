@@ -7,6 +7,9 @@
       "Leveling rehberine Path of Exile 2 1.0'ın Act 5 ve Act 6'sı eklendi. Bu adımlar henüz oyunda denenmedi; yanlış bir adım görürsen bildir.",
       "Fiyat kontrolü, 1.0 trade sitesinin mod kodlarıyla arama yapar.",
       "1.0 build'leri Build Rehberi'nde açılmıyordu; düzeltildi. Build açılır; veri paketinde olmayan gem, pasif ve eşyalar bir uyarıda ayrıca listelenir.",
+      "Interlude'lar 1.0'da oyundan kaldırıldı; Leveling rehberinden de çıktı.",
+      "Build Rehberi: 1.0'ın üçüncü silah seti ve silah seti pasifleri düzeltildi. Oyunun BuildPlanner klasöründeki 1.0 build'lerinde pasif ağaç artık işleniyor ve aşamalar adlarındaki seviyeye göre (\"Lvl 23-46\") sıralanıyor.",
+      "Fiyat kontrolü şimdilik oyunun dili English olmasını istiyor; Türkçe oyun dili desteği yolda.",
       "Oyun verisi hâlâ Path of Exile 2 0.5: veritabanındaki, craft'taki, item filter'daki ve build rehberindeki adlar ve değerler 1.0'dakinden farklı olabilir. 1.0 verisi, kaynaklar 1.0'a geçince bir güncellemeyle gelecek."
     ],
     "en": [
@@ -14,6 +17,9 @@
       "The leveling guide now has Act 5 and Act 6 of Path of Exile 2 1.0. These steps have not been tried in the game yet; if a step is wrong, report it.",
       "The price check searches with the mod ids of the 1.0 trade site.",
       "1.0 builds did not open in the Build Guide; fixed. The build opens, and the gems, passives and items the data pack does not have are listed in a warning.",
+      "The Interludes were removed from the game in 1.0; they are out of the leveling guide too.",
+      "Build Guide: 1.0's third weapon set and weapon set passives are fixed. 1.0 builds from the game's BuildPlanner folder now show their passive tree, and stages are ordered by the level in their names (\"Lvl 23-46\").",
+      "For now the price check needs the game's language set to English; support for the Turkish game language is on its way.",
       "The game data is still Path of Exile 2 0.5: names and values in the database, craft, item filter and build guide can differ from 1.0. The 1.0 data comes in an update once the sources move to 1.0."
     ]
   }
