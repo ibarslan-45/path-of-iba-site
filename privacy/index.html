@@ -17,19 +17,20 @@
 <h2>In short</h2>
 <ul>
 <li>No accounts, no ads, no telemetry. The program sends no data to us; we have no server.</li>
-<li>Your data stays on your computer. The program sends requests only to the services listed below, and only when you act. The one exception is the daily version check of the beta installed outside Microsoft Store (below).</li>
+<li>Your data stays on your computer. The program sends requests only to the services listed below, and only when you act. The one exception is the daily version check below; in the Store version it runs only if you allow it.</li>
 <li>AI chat is optional and works with your own API key and the provider you choose.</li>
 </ul>
 <h2>What the program reads</h2>
 <ul>
 <li><strong>Clipboard:</strong> when you press the price check shortcut, the item text the game copied is read once. The program doesn't write to the clipboard.</li>
-<li><strong>The game's log file (Client.txt):</strong> only if you turn it on, read-only. Only zone-entry and level lines are used. The program doesn't send these lines off your computer.</li>
+<li><strong>The game's log file (Client.txt):</strong> only if you turn it on, read-only. Only zone-entry and level lines, the zone names the game writes and titled boss names are used. The program doesn't send these lines off your computer.</li>
 <li><strong>Files you choose:</strong> build files, filter files, stash screenshots and images you attach to the AI chat. The program doesn't take screenshots and doesn't watch folders.</li>
 <li><strong>Site pages you open:</strong> a Maxroll or Mobalytics page you open in the program's site window. The program reads the build data that's already on that page.</li>
 </ul>
 <h2>What is stored on your computer</h2>
 <ul>
 <li>Settings, builds, progress, filter settings, craft sessions, the stash list and cached images stay in the program's own folder.</li>
+<li>When the game runs in Turkish, the official Turkish zone and boss names learned from Client.txt stay there too (only the zone id and the name). They are never sent anywhere, and the AI chat is not given them.</li>
 <li>AI chats are stored encrypted with Windows' encryption service (DPAPI).</li>
 <li>API keys are kept in Windows Credential Manager and are never written to a file.</li>
 <li>The beta keeps its own log file (<code>logs\beta.log</code>): error records and the status codes of price requests. Character names, your Windows user name and folder paths are hidden as they are written. The file doesn't leave your computer; only you can share it, with &quot;Prepare logs&quot;.</li>
@@ -48,8 +49,9 @@
 <tr><td>Links and the feedback form</td><td>Your system browser</td><td>The program only opens your browser. The program version, the channel (beta or Store), the Windows version and where the button is (About, the tray menu or an AI answer) are added to the feedback form's address; you fill in and submit the form. While there is no form address, the button only copies the contact address to the clipboard.</td></tr>
 </tbody>
 </table></div>
-<h2>Beta version check</h2>
-<p>The beta installed outside Microsoft Store reads a small version file on this site (<code>beta/surum.json</code>) at start, at most once a day, and tells you if a newer beta is out. Nothing is sent with the request: no cookies, no account, no personal information; the User-Agent is only the program's name and version. GitHub Pages, which hosts this site, sees the IP address and the User-Agent, as with any web request. Turn the check off in Settings &gt; General. The Store version never sends this request; Microsoft Store updates it. The program never downloads or installs itself.</p>
+<h2>Version check</h2>
+<p>The beta installed outside Microsoft Store reads a small version file on this site (<code>beta/surum.json</code>) at start, at most once a day, and tells you if a newer beta is out. Nothing is sent with the request: no cookies, no account, no personal information; the User-Agent is only the program's name and version. GitHub Pages, which hosts this site, sees the IP address and the User-Agent, as with any web request. Turn the check off in Settings &gt; General.</p>
+<p>The Microsoft Store version, if you say yes to the question at the first start or turn on Settings &gt; General &gt; &quot;Tell me about a new version&quot;, reads a small version file on this site (<code>store/surum.json</code>) at start, at most once a day, and tells you if a new version is in the Store. If you do not allow it, this request is never sent. Nothing is sent with the request: no cookies, no account, no personal information; the User-Agent is only the program's name and version. GitHub Pages, which hosts this site, sees the IP address and the User-Agent, as with any web request. Microsoft Store still does the update. The program never downloads or installs itself.</p>
 <h2>Feedback</h2>
 <p>The &quot;Feedback&quot; button opens the form on Tally in your browser. What you write and the files you attach reach us through Tally; its privacy policy applies: <a href="https://tally.so/help/gdpr">https://tally.so/help/gdpr</a>. Tally stores form submissions in the European Union.</p>
 <p>&quot;Prepare logs&quot; creates a file from the program's logs and writes it to your Desktop only when you press the button. It holds the program version, the channel, the Windows version, the screen resolution and scale, the language, the data pack and the overlay settings. Character names, guild name, your Windows user name, folder paths, keys, email addresses and trade messages are hidden in it; chats, builds and Client.txt lines never go into it. Attaching it to the form is your choice. We use feedback only to fix the program and don't share it with anyone.</p>

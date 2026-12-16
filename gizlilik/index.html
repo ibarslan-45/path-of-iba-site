@@ -17,19 +17,20 @@
 <h2>Kısaca</h2>
 <ul>
 <li>Hesap yok, reklam yok, telemetri yok. Program bize hiçbir veri göndermez; bizim bir sunucumuz yoktur.</li>
-<li>Verilerin bilgisayarında kalır. Program yalnızca senin bir eylemin üzerine, aşağıda sayılan hizmetlere istek gönderir. Tek istisna, Microsoft Store dışından kurulan betanın günlük sürüm denetimidir (aşağıda).</li>
+<li>Verilerin bilgisayarında kalır. Program yalnızca senin bir eylemin üzerine, aşağıda sayılan hizmetlere istek gönderir. Tek istisna, aşağıdaki günlük sürüm denetimidir; Store sürümünde yalnızca sen izin verirsen yapılır.</li>
 <li>AI sohbeti isteğe bağlıdır ve senin kendi API anahtarınla, senin seçtiğin sağlayıcıyla çalışır.</li>
 </ul>
 <h2>Programın okudukları</h2>
 <ul>
 <li><strong>Pano:</strong> fiyat kısayoluna bastığında, oyunun kopyaladığı eşya metni bir kez okunur. Program panoya yazmaz.</li>
-<li><strong>Oyunun kayıt dosyası (Client.txt):</strong> yalnızca sen açarsan, salt okunur. Yalnızca bölge girişi ve seviye satırları kullanılır. Program bu satırları bilgisayarından dışarı göndermez.</li>
+<li><strong>Oyunun kayıt dosyası (Client.txt):</strong> yalnızca sen açarsan, salt okunur. Yalnızca bölge girişi ve seviye satırları, oyunun yazdığı bölge adları ve unvanlı boss adları kullanılır. Program bu satırları bilgisayarından dışarı göndermez.</li>
 <li><strong>Seçtiğin dosyalar:</strong> build dosyaları, filtre dosyaları, stash ekran görüntüleri ve AI sohbetine eklediğin görseller. Program ekran görüntüsü almaz, klasör izlemez.</li>
 <li><strong>Seçtiğin site sayfaları:</strong> program içindeki site penceresinde açtığın Maxroll ya da Mobalytics sayfası. Program o sayfada zaten duran build verisini okur.</li>
 </ul>
 <h2>Bilgisayarında saklananlar</h2>
 <ul>
 <li>Ayarlar, build'ler, ilerleme, filtre ayarları, craft oturumları, stash listesi ve önbellekteki görseller programın kendi klasöründe durur.</li>
+<li>Oyun Türkçe çalışırken Client.txt'den öğrenilen resmi Türkçe bölge ve boss adları da orada durur (yalnızca bölge kimliği ve ad). Hiçbir yere gönderilmez; AI sohbetine de verilmez.</li>
 <li>AI sohbetleri, Windows'un şifreleme hizmetiyle (DPAPI) şifrelenerek saklanır.</li>
 <li>API anahtarları Windows Kimlik Bilgileri Yöneticisi'nde durur; hiçbir dosyaya yazılmaz.</li>
 <li>Beta sürümü kendi kayıt dosyasını tutar (<code>logs\beta.log</code>): hata kayıtları ve fiyat isteklerinin durum kodları. Karakter adları, Windows kullanıcı adı ve klasör yolları yazılırken gizlenir. Dosya bilgisayarından çıkmaz; yalnızca &quot;Kayıtları hazırla&quot; ile sen paylaşabilirsin.</li>
@@ -48,8 +49,9 @@
 <tr><td>Bağlantılar ve geri bildirim formu</td><td>Sistem tarayıcın</td><td>Program yalnızca tarayıcını açar. Geri bildirim formunun adresine program sürümü, kanal (beta ya da Store), Windows sürümü ve düğmenin yeri (Hakkında, tepsi menüsü ya da AI cevabı) eklenir; formu sen doldurup gönderirsin. Form adresi yokken düğme yalnızca iletişim adresini panoya kopyalar.</td></tr>
 </tbody>
 </table></div>
-<h2>Beta sürüm denetimi</h2>
-<p>Microsoft Store dışından kurulan beta, açılışta günde en çok bir kez bu sitedeki küçük bir sürüm dosyasını (<code>beta/surum.json</code>) okur ve daha yeni bir beta varsa haber verir. İstekle hiçbir bilgi gönderilmez: çerez, hesap ya da kişisel bilgi yoktur; User-Agent yalnızca program adı ve sürümüdür. Siteyi barındıran GitHub Pages, her web isteğinde olduğu gibi IP adresini ve User-Agent'ı görür. Denetim Ayarlar &gt; Genel'den kapatılır. Store sürümü bu isteği hiç göndermez; onu Microsoft Store günceller. Program kendini indirmez ve kurmaz.</p>
+<h2>Sürüm denetimi</h2>
+<p>Microsoft Store dışından kurulan beta, açılışta günde en çok bir kez bu sitedeki küçük bir sürüm dosyasını (<code>beta/surum.json</code>) okur ve daha yeni bir beta varsa haber verir. İstekle hiçbir bilgi gönderilmez: çerez, hesap ya da kişisel bilgi yoktur; User-Agent yalnızca program adı ve sürümüdür. Siteyi barındıran GitHub Pages, her web isteğinde olduğu gibi IP adresini ve User-Agent'ı görür. Denetim Ayarlar &gt; Genel'den kapatılır.</p>
+<p>Microsoft Store sürümü, ilk açılıştaki soruya evet dersen ya da Ayarlar &gt; Genel &gt; &quot;Yeni sürümü haber ver&quot;i açarsan, açılışta günde en çok bir kez bu sitedeki küçük bir sürüm dosyasını (<code>store/surum.json</code>) okur ve Store'da yeni sürüm varsa haber verir. İzin vermezsen bu istek hiç gönderilmez. İstekle hiçbir bilgi gönderilmez: çerez, hesap ya da kişisel bilgi yoktur; User-Agent yalnızca program adı ve sürümüdür. Siteyi barındıran GitHub Pages, her web isteğinde olduğu gibi IP adresini ve User-Agent'ı görür. Güncellemeyi yine Microsoft Store yapar. Program kendini indirmez ve kurmaz.</p>
 <h2>Geri bildirim</h2>
 <p>&quot;Geri bildirim&quot; düğmesi Tally üzerindeki formu tarayıcında açar. Formda yazdıkların ve eklediğin dosyalar Tally aracılığıyla bize ulaşır; Tally'nin gizlilik politikası geçerlidir: <a href="https://tally.so/help/gdpr">https://tally.so/help/gdpr</a>. Form kayıtlarını Tally Avrupa Birliği'nde saklar.</p>
 <p>&quot;Kayıtları hazırla&quot; programın kayıtlarından bir dosya oluşturur ve yalnızca senin bastığın düğmeyle Masaüstüne yazar. Dosyada program sürümü, kanal, Windows sürümü, ekran çözünürlüğü ve ölçeği, dil, veri paketi ve overlay ayarları bulunur. Karakter adları, lonca adı, Windows kullanıcı adı, klasör yolları, anahtarlar, e-posta adresleri ve trade mesajları gizlenir; sohbetler, build'ler ve Client.txt satırları dosyaya hiç girmez. Dosyayı forma eklemek senin kararındır. Geri bildirimleri yalnızca programı düzeltmek için kullanırız ve kimseyle paylaşmayız.</p>
