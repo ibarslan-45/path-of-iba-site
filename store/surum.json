@@ -1,0 +1,22 @@
+{
+  "version": "0.1.0-beta.4",
+  "date": "2026-12-16",
+  "notes": {
+    "tr": [
+      "Türkçe oyun dili desteği: oyun Türkçe çalışırken Leveling rehberi bölge ve boss adlarını oyunun resmi Türkçesiyle, yanında İngilizcesiyle gösterir (örneğin \"Nehir Kıyısı (The Riverbank)\"). Client.txt'nin Türkçe satırlarını da okur; sınıf adını \"Düellocu (Duelist)\" diye yazar.",
+      "Program, oynadıkça girdiğin bölgelerin ve unvanlı boss'ların Türkçe adlarını Client.txt'den öğrenir. Bu adlar yalnızca bilgisayarında saklanır; hiçbir yere gönderilmez, AI sohbetine de verilmez.",
+      "Fiyat kontrolü birçok Türkçe eşyada çalışır, sözlük her güncellemede büyür: eşya metni sözlükle İngilizceye çevrilip aranır. Sözlükte olmayan bir satır varsa fiyat kontrolü tahmin etmez, bunu açıkça söyler. Base'i tanınmayan rare eşya item class ve mod'larıyla aranır; panel base'in aramaya katılmadığını yazar.",
+      "Store sürümü yeni bir sürüm çıktığında haber verebilir: ilk açılışta izin ister; izin verirsen günde en çok bir kez küçük bir sürüm dosyasını okur. Ayarlar > Genel'den kapatılır. Güncellemeyi yine Microsoft Store yapar.",
+      "Fiyat kontrolü, Exiled Exchange 2'nin eşya listesinde olmayan yeni base'leri (örneğin Chronal Sceptre, Hardleather Coat, Frigid Wand) artık tanır; İngilizce oyun dilinde de.",
+      "Türkçe sözlüğün bir kısmı poe2db.tw'nin Türkçe sayfalarından gelir (CC BY-NC-SA 3.0); atıf Hakkında ekranında. Program poe2db'ye istek göndermez."
+    ],
+    "en": [
+      "Turkish game language support: when the game runs in Turkish, the leveling guide shows zone and boss names in the game's official Turkish with the English next to them (for example \"Nehir Kıyısı (The Riverbank)\"). It also reads Client.txt's Turkish lines and writes the class as \"Düellocu (Duelist)\".",
+      "As you play, the program learns the Turkish names of the zones you enter and of titled bosses from Client.txt. These names are stored only on your computer; they are never sent anywhere, and the AI chat is not given them.",
+      "The price check works on many Turkish items and the dictionary grows with each update: the item text is turned into English with a dictionary and then searched. If a line is not in the dictionary, the price check does not guess; it says so. A rare whose base is not recognised is searched by item class and mods, and the panel says the base was left out of the search.",
+      "The Store version can tell you when a new version is out: it asks at the first start, and if you allow it, it reads a small version file at most once a day. Turn it off in Settings > General. Microsoft Store still does the update.",
+      "The price check now recognises new bases missing from Exiled Exchange 2's item list (for example Chronal Sceptre, Hardleather Coat, Frigid Wand), in the English game language too.",
+      "Part of the Turkish dictionary comes from poe2db.tw's Turkish pages (CC BY-NC-SA 3.0); the credit is on the About screen. The program sends no request to poe2db."
+    ]
+  }
+}
